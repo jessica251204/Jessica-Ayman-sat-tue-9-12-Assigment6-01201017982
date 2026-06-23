@@ -1,0 +1,610 @@
+::selection {
+  background-color: rgb(203, 254, 28);
+  color: black;
+}
+.color-neon,
+.navbar-brand,
+h1 span,
+.fa-bell:hover,
+.fa-message:hover {
+  color: rgb(203, 254, 28);
+}
+.nav-link:hover a {
+  color: #c6ff00;
+}
+.navbar-nav .nav-link.active,
+.navbar-nav .nav-link.show {
+  color: rgb(203, 254, 28);
+}
+
+.navbar {
+  font-size: large;
+  font-family: "Chakra Petch", sans-serif;
+  border-bottom: 1px solid #1e2939;
+}
+.bg-navbar {
+  background-color: oklch(0.16 0.01 260.65);
+}
+.nav-actions {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.action-item {
+  display: flex;
+  align-items: center;
+}
+
+.navbar-toggler:focus {
+  box-shadow: 0 0 0 0;
+}
+
+.btn-shine {
+  position: relative;
+  overflow: hidden;
+  padding: 12px 24px;
+  background: #222;
+  color: white;
+  border: none;
+  background-color: rgb(203, 254, 28);
+  font-family: "Chakra Petch", sans-serif;
+}
+
+.btn-shine::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 50%;
+  height: 100%;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(255, 255, 255, 0.4),
+    transparent
+  );
+  transform: skewX(-25deg);
+  transition: left 0.6s ease;
+}
+
+.btn-shine:hover::before {
+  left: 150%;
+}
+.btn-bg-neon:hover {
+  background-color: rgb(203, 254, 28);
+}
+
+/* hero section */
+.hero-bg {
+  min-height: 100vh;
+  background-image:
+    linear-gradient(rgba(0, 0, 0, 0.85), rgba(0, 0, 0, 0.85)),
+    url(../images/hero-bg.jpg);
+  background-attachment: fixed;
+  background-size: cover;
+  background-position: center;
+}
+h1 {
+  font-family: days-one;
+  font-weight: 700;
+  font-size: 60px;
+  color: white;
+}
+.hero-text p {
+  font-family: "Chakra Petch", sans-serif;
+  color: #cbcfd6;
+  font-size: 16px;
+}
+.btn2 {
+  background-color: transparent;
+  color: rgb(203, 254, 28);
+  border: solid 2px rgb(203, 254, 28);
+}
+.btn2:hover {
+  background-color: #cbfe1c;
+}
+
+.hero-right {
+  position: relative;
+}
+
+.hero-img {
+  width: 100%;
+  border: 4px solid #cbfe1c;
+  border-radius: 25px;
+}
+
+.players-card {
+  position: absolute;
+  left: -40px;
+  bottom: -30px;
+
+  background-color: #08111f;
+  padding: 20px 30px;
+  border-radius: 20px;
+
+  display: flex;
+  align-items: center;
+  gap: 15px;
+
+  color: white;
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.5);
+}
+
+.players-card i {
+  color: #cbfe1c;
+  font-size: 30px;
+}
+
+.players-card p {
+  margin: 0;
+  color: #9da3ad;
+}
+
+.players-card h3 {
+  margin: 0;
+  font-weight: bold;
+}
+
+/* titles */
+.title h2 {
+  font-weight: 700;
+  font-size: 48px;
+  font-family: days-one;
+}
+.title .information {
+  color: #979797;
+  font-family: "Chakra Petch", sans-serif;
+  font-size: 20px;
+}
+.section-title {
+  position: relative;
+  display: inline-block;
+  color: #c6ff00;
+  font-size: 18px;
+  font-weight: bold;
+  font-family: "Chakra Petch", sans-serif;
+}
+.section-title::before,
+.section-title::after {
+  content: "";
+  position: absolute;
+  top: 50%;
+  width: 80px;
+  height: 2px;
+  background-color: #c6ff00;
+}
+.section-title::before {
+  right: 100%;
+  margin-right: 20px;
+}
+.section-title::after {
+  left: 100%;
+  margin-left: 20px;
+}
+
+/* our games */
+
+/* .carousel-indicators [data-bs-target] {
+  width: 50px;
+  height: 50px;
+  margin-top: 50px;
+  background-color: transparent;
+  border: 1px solid #979797;
+} */
+
+.carousel-inner .game-card img {
+  object-fit: cover;
+  transition: 0.5s;
+  overflow: hidden;
+  border-radius: 24px;
+  box-sizing: border-box;
+  border: 3px solid #c6ff00;
+}
+.game-card {
+  position: relative;
+  overflow: hidden;
+  border-radius: 24px;
+}
+.game-card .img7 {
+  height: 312px;
+  object-fit: cover;
+}
+
+.overlay {
+  position: absolute;
+  top: 0;
+  left: 12px;
+  padding: 12px;
+  opacity: 0;
+  transition: 0.5s;
+  font-size: 14px;
+}
+.overlay span {
+  background-color: #4f4f4f7e;
+  border-radius: 24px;
+  color: white;
+}
+.overlay i {
+  color: #c6ff00;
+}
+.game-card:hover img {
+  transform: scale(1.01);
+}
+.game-card:hover .overlay {
+  opacity: 1;
+}
+
+.game-heading h3 {
+  display: flex;
+  align-items: center;
+  margin-top: 220px;
+  color: #000;
+  font-size: 18px;
+  font-weight: bold;
+  font-family: "Chakra Petch", sans-serif;
+}
+.carsouel-btns {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  margin-top: 30px;
+}
+
+.previous,
+.next {
+  width: 60px;
+  height: 60px;
+  background-color: #1e2939;
+  border: 1px solid #9ca3af;
+  border-radius: 50%;
+  transition: 0.3s;
+}
+
+.previous:hover,
+.next:hover {
+  border-color: #c6ff00;
+}
+
+.carousel-control-prev,
+.carousel-control-next {
+  position: static;
+  width: 100%;
+  height: 100%;
+  opacity: 1;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.carousel-control-prev i,
+.carousel-control-next i {
+  color: white;
+  font-size: 20px;
+  transition: 0.3s;
+}
+
+.previous:hover i,
+.next:hover i {
+  color: #c6ff00;
+}
+.btn-outline-neon {
+  border: 1px solid #c6ff00;
+  background-color: transparent;
+  color: #c6ff00;
+}
+.btn-outline-neon:hover {
+  background-color: #c6ff00;
+}
+
+/* what we do */
+.title .head2 {
+  font-family: "Chakra Petch", sans-serif;
+}
+.card1 {
+  width: 100%;
+  height: 300px;
+  background-color: oklch(0.22 0 0);
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  border-radius: 24px;
+  overflow: hidden;
+  border: 1px solid oklch(0.28 0.03 257.69);
+}
+.icon1 {
+  width: 60px;
+  height: 60px;
+  background-color: #1e2939;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 14px;
+  padding: 36px;
+  transition: 0.2s;
+}
+.card1 h2 {
+  font-family: days-one;
+  font-size: 21px;
+}
+.card1:hover {
+  border: 1px solid #c6ff00;
+}
+.card1:hover .icon1 {
+  background-color: #c6ff00;
+}
+.card1:hover i {
+  color: #000;
+}
+.corners i {
+  position: absolute;
+  color: #c6ff00;
+  transition: all 0.2s ease;
+}
+.left-top {
+  top: -30px;
+  left: -30px;
+}
+
+.bottom-right {
+  bottom: -30px;
+  right: -30px;
+}
+.card1:hover .corners i {
+  color: #c6ff00;
+}
+.card1:hover .left-top {
+  top: 10px;
+  left: 10px;
+}
+
+.card1:hover .bottom-right {
+  bottom: 10px;
+  right: 10px;
+}
+.what-we-do img {
+  height: 300px;
+  object-fit: cover;
+}
+.section-separator {
+  position: relative;
+  height: 40px;
+}
+
+.section-separator::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  bottom: 50%;
+  transform: translateX(-50%);
+  width: 80%;
+  max-width: 600px;
+  height: 2px;
+
+  background: linear-gradient(
+    90deg,
+    transparent,
+    #c6ff00 20%,
+    #c6ff00 80%,
+    transparent
+  );
+
+  box-shadow:
+    0 0 10px #c6ff00,
+    0 0 20px rgba(198, 255, 0, 0.3);
+}
+
+/* animation */
+.teams {
+  background: #030b17;
+}
+
+.marquee {
+  overflow: hidden;
+  width: 100%;
+}
+
+.marquee-track {
+  display: flex;
+  width: max-content;
+  gap: 25px;
+}
+.bg-animation {
+  background: radial-gradient(
+    ellipse,
+    rgba(198, 255, 0, 0.85) 0%,
+    transparent 70%
+  );
+}
+.logo-card {
+  width: 100px;
+  height: 100px;
+  /* background: #07172b; */
+  border-radius: 20px;
+  flex-shrink: 0;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.logo-card img {
+  width: 90%;
+  height: 90%;
+  object-fit: contain;
+}
+
+.left {
+  animation: moveLeft 15s linear infinite;
+}
+
+.right {
+  animation: moveRight 15s linear infinite;
+}
+
+/* our team */
+
+.profile-card {
+  position: relative;
+  filter: grayscale(100%) brightness(0.9);
+  transition: 0.5s;
+}
+
+.profile-card:hover {
+  filter: grayscale(0%) brightness(1);
+}
+.profile-card:hover .profile .paragraph-2,
+.profile-card:hover .profile .rotate-text {
+  color: #c6ff00;
+}
+
+.profile-info {
+  position: absolute;
+  bottom: 10px;
+}
+.profile-info p {
+  margin: 0;
+  color: white;
+  font-size: 14px;
+  font-family: "chPetch", sans-serif;
+}
+.profile-info .paragraph-2 {
+  color: gray;
+  font-size: 13px;
+}
+.profile-info h3 {
+  font-family: days-one;
+  font-size: 20px;
+}
+.rotate-text {
+  writing-mode: vertical-rl;
+  text-orientation: mixed;
+}
+
+/* contact us */
+.bg-form {
+  background-color: #0e131e;
+}
+.contact-us .row {
+  border-bottom: 0;
+}
+.bg-form {
+  background: #07111f;
+}
+
+.form-card {
+  background: #1b2538;
+  border-radius: 20px;
+  height: 150px;
+}
+
+.icon {
+  width: 80px;
+  height: 80px;
+  background: #d8ff19;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.icon i {
+  font-size: 30px;
+  color: #000;
+}
+
+.card-info h3 {
+  color: #fff;
+  font-family: days-one;
+  font-size: 20px;
+}
+
+.card-info p {
+  color: #9ca3af;
+  margin-bottom: 0;
+  font-family: "Chakra Petch", sans-serif;
+}
+.last-card {
+  background: linear-gradient(to right, #cbfe1c, #3fc05a);
+  border-radius: 20px;
+}
+.last-card h3 {
+  font-family: days-one;
+  font-size: 24px;
+}
+.icons {
+  width: 50px;
+  height: 50px;
+  background-color: #000;
+}
+.icons i {
+  font-size: 20px;
+  color: #c6ff00;
+}
+.icons i:hover {
+  opacity: 0.3;
+}
+.bg-message {
+  background-color: #1b2538;
+  border-radius: 20px;
+}
+.bg-message h3 {
+  font-family: days-one;
+  font-size: 24px;
+}
+
+label,
+select,
+textarea {
+  font-size: 14px;
+  color: oklch(92.345% 0.01222 259.927);
+  font-family: "Chakra Petch", sans-serif;
+}
+.form-control,
+.form-select,
+input,
+select,
+textarea {
+  background-color: oklch(0.37 0.03 260.19);
+  color: #b0bac8;
+  border: 1px solid transparent;
+}
+.form-control:focus,
+.form-select:focus,
+input:focus,
+select:focus,
+textarea:focus {
+  background-color: oklch(0.37 0.03 260.19);
+  color: #89909a !important;
+  border-color: #c6ff00 !important;
+}
+input::placeholder,
+select option,
+.form-selsct,
+textarea::placeholder {
+  color: rgb(241, 241, 241) !important;
+}
+
+/* footer */
+.logo-footer {
+  font-family: "Chakra Petch", sans-serif;
+}
+.footer .border-foot {
+  border-bottom: 2px solid #1e2939;
+}
+.footer .header {
+  font-family: days-one;
+  font-weight: 700;
+}
+.footer .content p,
+.footer .col-4 p,
+.footer .col-4 a {
+  color: #979797;
+  font-family: "Chakra Petch", sans-serif;
+}
+.footer .content p:hover .footer .col-4 a:hover {
+  color: #cbfe1c;
+}

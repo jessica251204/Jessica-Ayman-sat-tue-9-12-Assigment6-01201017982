@@ -1,0 +1,76 @@
+
+
+/* small to large screens */
+@media (max-width: 992px) {
+  .navbar-collapse {
+     border-top: 1px solid oklch(0.28 0.03 257.69);
+    margin-top: 1rem;
+    padding-top: 1rem;
+  }
+
+  .nav-actions {
+    flex-direction: column;
+    /* align-items: stretch; */
+     border-top: 1px solid oklch(0.28 0.03 257.69);
+    gap: 0;
+    width: 100%;
+  }
+
+  .action-item,
+  .action-btn {
+    width: 100%;
+    padding: 12px 0;
+  }
+
+  .action-item {
+    display: flex;
+    align-items: center;
+  }
+
+  .action-btn {
+    width: 100%;
+  }
+
+  .hero-section .col-6{
+    width: 100%;
+  }
+  .hero-text{
+    text-align: center;
+  }
+
+    .hero-btns{
+    display: flex;
+  }
+  .hero-btns button{
+    width: 50%;
+  }
+  input{
+    width: 100%;
+  }
+}
+
+
+
+
+@font-face {
+    font-family: days-one;
+    src: url(../fonts/DaysOne-Regular.ttf);
+}
+
+@keyframes moveLeft {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-25%);
+  }
+}
+
+@keyframes moveRight {
+  from {
+    transform: translateX(-25%);
+  }
+  to {
+    transform: translateX(0);
+  }
+}
